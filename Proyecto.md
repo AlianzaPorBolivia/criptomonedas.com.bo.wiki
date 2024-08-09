@@ -4,7 +4,10 @@
 
 Bienvenidos a Criptomonedas.com.bo, la primera plataforma boliviana de intercambio de criptomonedas, diseñada para ofrecerte una experiencia de trading segura, rápida y eficiente. Inspirada en las mejores prácticas de la industria, como Binance, nuestra app te permite acceder a un mercado global con el respaldo de dólares estadounidenses, asegurando estabilidad y confianza en cada transacción. Con Criptomonedas.com.bo, podrás gestionar tus activos digitales, realizar compras y ventas en tiempo real, y mantenerte informado con las últimas tendencias del mercado, todo desde la comodidad de tu dispositivo móvil. Únete a nosotros y forma parte del futuro financiero de Bolivia.
 
-## Objetivos del Proyecto
+## Objetivo general
+xxx
+
+## Objetivos específicos
 
 - **Desarrollar una plataforma de trading de criptomonedas** que esté optimizada para el mercado boliviano, facilitando el acceso a criptomonedas tanto a nivel nacional como internacional.
 - **Integrar el respaldo de dólares estadounidenses** para brindar estabilidad a los usuarios, permitiendo transacciones seguras y confiables.
