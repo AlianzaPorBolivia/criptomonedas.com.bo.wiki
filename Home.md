@@ -1,5 +1,8 @@
 Bienvenido a criptomonedas.com.bo wiki!
 
+
+[Link a nuestro Figma](https://www.figma.com/design/5LEI7z1boCiJpJ2qvGS0NU/criptomonedas.com.bo)
+
 Bienvenidos a Criptomonedas.com.bo, la primera plataforma boliviana de intercambio de criptomonedas, diseñada para ofrecerte una experiencia de trading segura, rápida y eficiente.
 
 ![image](https://github.com/user-attachments/assets/7b4aaffa-f6db-4d92-9690-ee4bb2883715)
